@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site modelo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+   <style>
+    :root {
+      --bg: #f4f6f8;
+      --card-a: #e9ca2f; /* Roxo */
+      --card-b: #1d0dfa; /* Ciano */
+      --card-c: #4e789d; /* Verde */
+      --text-light: #ffffff;
+      --shadow: 0 8px 24px rgba(16,24,40,0.22);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial;
+      background: var(--bg);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 32px;
+      padding: 20px;
+    }
+
+    .wrap {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 32px;
+    }
+
+    .single {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .card {
+      flex: 1;
+      min-height: 400px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      transition: transform .2s ease, box-shadow .2s ease;
+      color: var(--text-light);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 14px 36px rgba(16,24,40,0.28);
+    }
+
+    .card-a { background: var(--card-a); }
+    .card-b { background: var(--card-b); }
+    .card-c { background: var(--card-c); max-width: 80%; width: 100%; }
+
+    .titulo h3 {
+      margin: 0;
+      font-size: 22px;
+      color: var(--text-light);
+    }
+
+    .titulo p {
+      margin: 4px 0 0;
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    .conteudo {
+      flex: 1;
+      margin-top: 16px;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+
+    @media (max-width: 900px) {
+      .wrap {
+        flex-direction: column;
+      }
+      .card {
+        min-height: 300px;
+      }
+      .card-c {
+        max-width: 100%;
+      }
+    }
+    body {
+      background-color: black;
+    }
+    
+  </style>
+</head>
+<body>
+  
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Projeto MACCA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#destaque">Destaque dos temas</a></li>
+            <li><a class="dropdown-item" href="#video">Vídeo do assunto</a></li>
+            <li><a class="dropdown-item" href="#conteudo">Conteúdo do projeto</a></li>
+            <li><a class="dropdown-item" href="#galeria">Galeria de fotos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="partebanner">
+    <img class="banner" src="A Evolução não é exclusiva dos humanos. (1).png" alt="" >
+</section>
+
+<h1 style="color: white;" id="destaque">Destaques do Tema</h1>
+<section class="destaques">
+    
+
+    <div class="card" style="width: 18rem;">
+  <img src="biografia.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+   <p class="card-text" style="color: black;">Biografia</p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="carreira.jfif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text" style="color: black;">Carreira</p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="curiosidades.jfif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text"style="color: black;">Curiosidades Técnicas</p>
+  </div>
+</div>
+</section>
+
+<h1 style="color: white;" id="video">Video do assunto</h1>
+<section class="video">
+  <iframe width="100%" height="100%" src="https://www.youtube.com/embed/5fN3JXwer2U?si=VWQJaXXSrpi3Uv4a" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+<h1 style="color: white;" id="conteudo">CONTEUDO DO PROJETO</h1>
+<div class="wrap">
+  <div class="card card-a">
+    <div class="titulo">
+      <h3>Biografia</h3>
+      <p style="color: black;">Guido van Rossum é um engenheiro de software holandês, amplamente conhecido por ser o criador da linguagem de programação Python, uma das mais populares e influentes linguagens do mundo contemporâneo.
+Durante o final da década de 1980, enquanto trabalhava no Centrum Wiskunde & Informatica (CWI), um centro de pesquisa em computação na Holanda, Guido começou a desenvolver uma nova linguagem de programação como um projeto pessoal para passar o tempo durante o Natal de 1989.
+Inspirado por linguagens como ABC, Modula-3 e C, Guido queria criar uma linguagem que fosse poderosa, mas ao mesmo tempo fácil de ler e escrever.
+A primeira versão pública do Python (0.9.0) foi lançada em 1991. Desde então, a linguagem evoluiu significativamente, sendo adotada em áreas como ciência de dados, inteligência artificial, desenvolvimento web, automação e educação.</p>
+    </div>
+  </div>
+
+  <div class="card card-b">
+    <div class="titulo">
+      <h3>Carreira</h3>
+      <p style="color: black;">Em 2005, ele ingressou no Google, onde trabalhou por cerca de sete anos. Lá, ele não apenas contribuiu com projetos internos da empresa usando Python, mas também teve a liberdade de continuar liderando o desenvolvimento da linguagem. Após sair do Google, em 2013, foi contratado pela Dropbox, uma empresa conhecida por valorizar a simplicidade e a eficiência de código — qualidades que se alinham perfeitamente à filosofia do Python.
+Com o Python, sua carreira teve mais um capítulo inesperado: em 2020, Guido saiu da aposentadoria para se juntar à equipe de desenvolvedores da Microsoft, com foco em melhorar o desenvolvimento do python.</p>
+    </div>
+  </div>
+</div>
+
+<div class="single">
+  <div class="card card-c">
+    <div class="titulo">
+      <h3>Curiosidades Técnicas</h3>
+    </div>
+    <div class="conteudo">
+      <p>1. Python foi escrito originalmente em C
+A primeira implementação da linguagem (CPython) é feita em C, e até hoje essa é a versão de referência do Python.
+<br>
+
+2. A indentação não é estética, é obrigatória
+Diferente da maioria das linguagens, Python usa indentação (espaços) para definir blocos de código. Isso elimina a necessidade de chaves ({}), como em C ou Java.
+<br>
+
+3. A linguagem foi projetada para ser legível até para não-programadores
+Guido priorizou uma sintaxe limpa, com comandos que se assemelham à linguagem humana, como print, if, else, in, etc.
+<br>
+
+4. O gerenciamento de memória é automático (garbage collector)
+Python faz coleta de lixo automática, ou seja, libera a memória usada por objetos que não são mais acessíveis.
+<br>
+
+5. Python suporta múltiplos paradigmas de programação
+É possível programar em Python de forma procedural, orientada a objetos e funcional — algo incomum em linguagens de alto nível.
+<br>
+
+6. Não existe constante nativa em Python
+Por convenção, variáveis escritas em letras maiúsculas são tratadas como constantes, mas o interpretador não impede que sejam alteradas.
+<br>
+
+7. Python tem tipagem dinâmica e forte
+Você não precisa declarar tipos, mas não pode fazer operações incompatíveis entre tipos (como somar string com número).
+<br>
+
+8. O Zen of Python é um conjunto de princípios filosóficos
+Digite import this no terminal Python e verá um “manifesto” que define as boas práticas e estilo ideal da linguagem.
+<br>
+
+9. Python é interpretado, não compilado
+O código é convertido em bytecode e executado por uma máquina virtual (PVM - Python Virtual Machine).
+<br>
+
+10. O Python 3 não é totalmente compatível com o Python 2
+Por isso, a transição demorou anos. Python 2 chegou ao fim do suporte oficial apenas em 2020.
+<br>
+
+11. Tem uma biblioteca padrão considerada “baterias incluídas”
+Python vem com uma vasta quantidade de módulos prontos para uso: rede, banco de dados, arquivos, expressões regulares, testes, etc.
+<br>
+
+12. O interpretador Python é multiplataforma
+Funciona nativamente em Linux, Windows, macOS e pode ser executado em celulares e navegadores com adaptações.
+<br>
+</p>
+    </div>
+  </div>
+</div>
+<h1 style="color: white;" id="galeria">GALERIA DE FOTOS</h1>
+<section class="galeria">
+  <div>
+    <img class="imggaleria" src="ft1.jpg" alt="">
+  </div>
+  
+    <div>
+    <img class="imggaleria" src="ft2.jpg" alt="">
+  </div>
+
+    <div>
+    <img class="imggaleria" src="ft3.jpg" alt="">
+  </div> 
+
+   <div>
+    <img class="imggaleria" src="ft4.jpg" alt="">
+  </div> 
+  
+   <div>
+    <img class="imggaleria" src="ft5.jpg" alt="">
+  </div> 
+   <div>
+    
+    <img class="imggaleria" src="ft6.jpg" alt="">
+  </div> 
+</section>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,63 @@
+.boby{
+    margin: 0%;
+    text-align: center;
+}
+.banner{
+    width: 100%;
+    background-color: aqua;
+}
+.destaques{
+   background-color: blanchedalmond;
+   display: flex;
+  justify-content:space-around;
+  padding: 1%;
+
+  
+  
+ 
+   
+
+}
+h1{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+    
+.video{
+    width: 100%;
+    height: 450px;
+}
+    
+
+  
+
+.galeria{
+    width: 100%;
+    height: 100%;
+    padding: 1%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    background-color: blue;
+}
+
+.imggaleria{
+    width: 250px;
+    height: 250px;
+    border-radius: 5%;
+    padding: 3px;
+}
+@media (max-width: 800px) {
+  .galeria {
+    width: 100%;
+    justify-content: center;
+   
+    background-color: black;
+    height: auto;
+  }
+}
+
+h1 {
+    color: white;
+}
